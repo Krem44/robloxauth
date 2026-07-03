@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "robloxauth",
+	"upload_source_maps": true,
+	"observability": {
+		"enabled": true
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "robloxauthdb",
+			"database_id": "952d023c-a7d3-4a3c-a2a4-b31bd02b4df1"
+		}
+	]
+}
